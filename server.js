@@ -6,7 +6,7 @@ const app = express();
 // allow any origin (for demo)
 app.use(cors());
 
-app.get('/api/hello', (req, res) => {
+app.get('/p', (req, res) => {
   res.json({
     message: 'Hello from backend 👋',
     time: new Date().toISOString(),
