@@ -18,7 +18,11 @@ app.get('/api', (req, res) => {
 });
 
 app.all('*', (req, res) => {
-  res.status(404).json({ error: 'yes' });
+ // res.status(404).json({ error: 'yes' });
+   res.json({
+    message: 'Hello from backend 👋',
+    time: new Date().toISOString(),
+  });
 });
 
 const port = process.env.PORT || 3001;
