@@ -18,7 +18,7 @@ app.get('/api', (req, res) => {
 });
 
 app.all('*', (req, res) => {
-  res.status(404).json({ error: 'Not found' });
+  res.status(404).json({ error: 'yes' });
 });
 
 const port = process.env.PORT || 3001;
